@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>ProblemConverter.Formats.Pcms2</RootNamespace>
+
+    <!-- Собранный модуль кладётся в папку плагинов рядом с приложением. -->
+    <OutputPath>$(MSBuildThisFileDirectory)..\..\plugins\</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+
+    <!-- Отладочные символы кладутся внутрь сборки: в папке модулей
+         остаются только сами модули, а в сообщениях об ошибках
+         по-прежнему видны файл и строка. -->
+    <DebugType>embedded</DebugType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Контракты приходят из приложения-хозяина, поэтому ядро рядом с модулем не копируется. -->
+    <ProjectReference Include="..\ProblemConverter.Core\ProblemConverter.Core.csproj" Private="false" />
+  </ItemGroup>
+
+</Project>

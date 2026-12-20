@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "ProblemConverter.Api/1.0.0": {
+        "dependencies": {
+          "ProblemConverter.Core": "1.0.0"
+        },
+        "runtime": {
+          "ProblemConverter.Api.dll": {}
+        }
+      },
+      "ProblemConverter.Core/1.0.0": {
+        "runtime": {
+          "ProblemConverter.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ProblemConverter.Api/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ProblemConverter.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

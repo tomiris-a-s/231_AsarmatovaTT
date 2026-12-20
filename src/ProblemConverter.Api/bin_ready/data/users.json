@@ -1,0 +1,21 @@
+[
+  {
+    "UserName": "admin",
+    "PasswordHash": "S/e6zpgGmnBJiBuyroATKA==:zGnt0avwCQq6ryuqbPYjtbv7Z3ZgGJTCYLUAYpa09qU=",
+    "Role": "Admin",
+    "Rights": [],
+    "CreatedAt": "2026-12-20T20:04:47.9038801+06:00"
+  },
+  {
+    "UserName": "user",
+    "PasswordHash": "0YFIBXDQBbqKLKoQk8zJVg==:dY1NDY28FT/bbbvzanOyGZm53Y04JB23dlxtYAFPhoE=",
+    "Role": "User",
+    "Rights": [
+      {
+        "From": "PCMS2",
+        "To": "KRSU"
+      }
+    ],
+    "CreatedAt": "2026-12-20T20:04:47.9314202+06:00"
+  }
+]
